@@ -14,7 +14,9 @@ Training materials and student-friendly resources
 
 Whether you're a beginner or a tech-savvy user, this wiki will help you make the most of our motion capture tools.
 
-I'll highly recommend to follow this presentation for more graphic and visual presentation for the steps by steps of using the Rokoko motion suit.
+I highly recommend following this presentation for a more graphic and visual presentation of the steps by steps for using the Rokoko motion suit. 
+
+https://www.canva.com/design/DAGZDwe8xMk/Ax7ytVTAsNMl7O1oI0MVVw/edit?utm_content=DAGZDwe8xMk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 Disclaimer!
 
