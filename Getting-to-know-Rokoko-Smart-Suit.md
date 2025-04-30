@@ -14,9 +14,13 @@ Designed with comfort and mobility in mind, the suit is lightweight, breathable,
 
 4. Software Compatibility
 Fully compatible with major 3D software platforms, including:
+
 * Blender
+
 * Unreal Engine
+
 * Unity
+
 * Autodesk Maya
 
 5. Easy Setup
@@ -27,7 +31,9 @@ Why Use Rokoko?
 Unlike traditional optical mocap systems, the Smartsuit Pro simplifies the motion capture process:
 
 * No need to set up camera rigs or controlled environments
+
 * Works in small spaces with minimal technical overhead
+
 * Suitable for both professional production and educational use
 
 Whether you're creating realistic character animations or experimenting with interactive design, the Rokoko Smartsuit Pro brings human motion into the digital world with speed and flexibility.
