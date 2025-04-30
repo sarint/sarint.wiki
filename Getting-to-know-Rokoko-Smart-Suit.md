@@ -17,10 +17,11 @@ Fully compatible with major 3D software platforms, including:
 * Unity
 * Autodesk Maya
 
-Easy Setup
+5. Easy Setup
 With Rokoko Studio, the companion software, setup is straightforward—even for beginners—allowing you to start capturing motion in minutes.
 
 Why Use Rokoko?
+
 Unlike traditional optical mocap systems, the Smartsuit Pro simplifies the motion capture process:
 
 * No need to set up camera rigs or controlled environments
