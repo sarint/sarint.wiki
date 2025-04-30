@@ -1,6 +1,6 @@
 The Rokoko Smartsuit Pro is a cutting-edge, high-performance motion capture suit designed to bring real-time human motion into digital environments. Widely used by animators, game developers, and filmmakers, it enables intuitive and portable performance capture without the need for traditional motion capture studios.
 
-Key Features
+Key Features:
 1. Wireless & Markerless
 The suit operates entirely wirelessly, using built-in inertial measurement unit (IMU) sensors to track full-body motion—no external cameras or markers required.
 
@@ -11,7 +11,7 @@ Captures motion live and in real time, making it ideal for streaming animation d
 Designed with comfort and mobility in mind, the suit is lightweight, breathable, and can be worn easily over regular clothing.
 
 4. Software Compatibility
-Fully compatible with major 3D software platforms including:
+Fully compatible with major 3D software platforms, including:
 * Blender
 * Unreal Engine
 * Unity
@@ -22,6 +22,7 @@ With Rokoko Studio, the companion software, setup is straightforward—even for 
 
 Why Use Rokoko?
 Unlike traditional optical mocap systems, the Smartsuit Pro simplifies the motion capture process:
+
 * No need to set up camera rigs or controlled environments
 * Works in small spaces with minimal technical overhead
 * Suitable for both professional production and educational use
