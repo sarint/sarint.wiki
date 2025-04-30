@@ -1,5 +1,3 @@
-
-![image](https://github.com/user-attachments/assets/4e4c4168-6e0d-43fa-8684-3fca4977fcc6)
 Welcome to the sarint Wiki!
 
 This wiki serves as the official documentation and user manual for our Motion Capture System, developed as part of a capstone project within the Faculty of ICT. It provides clear guidance for setting up, operating, and applying the Rokoko motion capture suit in academic and creative environments.
